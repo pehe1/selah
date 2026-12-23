@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/*.py
+!/*.cmd
+!/README.md
+!/exemplo/
+!/exemplo/estudo.pdf
+!/exemplo/estudo.pgm.gz
+!/exemplo/estudo.musicxml
+
+!/.gitattributes
+!/exemplo/Selah-Estudo-02.pdf
+!/exemplo/Selah-Estudo-02-revisado.musicxml
